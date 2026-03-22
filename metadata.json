@@ -1,0 +1,5 @@
+{
+  "name": "JerseyStore - E-commerce de Camisetas de Futebol",
+  "description": "Loja completa de camisetas de futebol (retrô, atuais e réplicas) com painel administrativo, checkout e gestão de pedidos.",
+  "requestFramePermissions": []
+}
